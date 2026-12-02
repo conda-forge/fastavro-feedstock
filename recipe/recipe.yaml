@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: fastavro
-  version: "1.13.1"
+  version: "1.14.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 6f05aa2539bf7a19e9eb3bdaf6580c4d0f082a8230f641eaf9c84e4bcf0e6bc4
+  sha256: 4f613bc4d666ccc25b6568197f223ecab691016147ed3ac9b851bd75446f0e75
 
 build:
   number: 0
