@@ -13,7 +13,7 @@ source:
   sha256: 4f613bc4d666ccc25b6568197f223ecab691016147ed3ac9b851bd75446f0e75
 
 build:
-  number: 0
+  number: 1
   script:
     env:
       FASTAVRO_USE_CYTHON: "1"
